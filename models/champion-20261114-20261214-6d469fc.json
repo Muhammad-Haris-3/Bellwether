@@ -1,0 +1,74 @@
+{
+  "artifact_sha256": "7bf493afb815e5bf24b988eca622fb307f9919e7e01c5b66bef3e8262aab3709",
+  "code_commit": "6d469fc219b05e5b57e8f67b5fac391d2fdbb2e0",
+  "feature_names": [
+    "abs_byte_delta",
+    "account_newness",
+    "byte_delta",
+    "comment_has_link",
+    "comment_hidden",
+    "comment_length",
+    "editor_days_known",
+    "editor_edits_reverted",
+    "editor_edits_seen",
+    "editor_is_new_to_us",
+    "editor_reverts_performed",
+    "has_comment",
+    "hour_cos",
+    "hour_sin",
+    "is_logged_out",
+    "is_minor",
+    "is_mobile",
+    "is_new_page",
+    "is_reverting",
+    "is_section_edit",
+    "is_temp_account",
+    "is_visual_editor",
+    "page_edits_reverted",
+    "page_edits_seen",
+    "removed_most_of_page",
+    "tag_count",
+    "weekday_cos",
+    "weekday_sin"
+  ],
+  "human_labels": {
+    "n_available": 0,
+    "n_used": 0,
+    "slices": {
+      "random": 0,
+      "ranked": 0
+    },
+    "weight": 3.0
+  },
+  "hyperparameters": {
+    "learning_rate": 0.1,
+    "max_iter": 200,
+    "random_state": 20260814
+  },
+  "model_version": "champion-20261114-20261214-6d469fc",
+  "n_train_events": 171314,
+  "n_train_positives": 31789,
+  "offline_metrics": {
+    "base_rate": 0.18556,
+    "in_sample_brier": 0.107205,
+    "in_sample_pr_auc": 0.604607,
+    "note": "in-sample only; out-of-sample lives in outcome.evaluations and the register"
+  },
+  "segment_bands": {
+    "edit_size": [
+      4.0,
+      27.0,
+      107.0
+    ],
+    "page_activity": [
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "sklearn_version": "1.9.0",
+  "training_window": [
+    "2026-11-14 00:00:00+00:00",
+    "2026-12-14 00:00:00+00:00"
+  ]
+}
