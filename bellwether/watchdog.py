@@ -218,7 +218,7 @@ def check(conn: Any, *, deployed_build: str | None = None) -> list[Fault]:
             Fault(
                 "storage",
                 f"the database is {used / 1e6:.0f} MB, past its {budget_bytes / 1e6:.0f} MB "
-                "budget. Neon refuses every write at 512 MB, and the first sign of that is "
+                "budget. Neon refuses every write at 1024 MB, and the first sign of that is "
                 "ingestion failing for reasons that look nothing like storage",
             )
         )
