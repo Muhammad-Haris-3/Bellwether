@@ -1,10 +1,10 @@
 {
   "algorithm": "sha256",
-  "digest": "7dacdb81ab3e8a26ae91a2fa7e1a5141fff1b31d15da5af1c5807f7730d170f4",
+  "digest": "6f5a8b6c5998b443ac2750762f1a21b9e2c9db3c86f550d8b2867b91ca0a6805",
   "month": "2026-11",
   "row_counts": {
-    "outcome.labels": 60116,
-    "register.predictions": 54470
+    "outcome.labels": 50014,
+    "register.predictions": 47621
   },
-  "sealed_at_utc": "2026-12-24T10:15:28.741572+00:00"
+  "sealed_at_utc": "2026-12-25T10:25:04.100331+00:00"
 }
