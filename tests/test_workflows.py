@@ -69,7 +69,8 @@ def test_a_delayed_run_is_not_cancelled_by_its_successor(name: str) -> None:
 def test_the_run_is_bounded(name: str) -> None:
     """NFR-5: a run must finish before its successor is due."""
     job = next(iter(_load(name)["jobs"].values()))
-    assert job["timeout-minutes"] <= 10
+    # Metrics is daily, so its successor is a day away.
+    assert job["timeout-minutes"] <= (25 if name == "metrics.yml" else 10)
 
 
 @pytest.mark.parametrize("name", sorted(SCHEDULED))

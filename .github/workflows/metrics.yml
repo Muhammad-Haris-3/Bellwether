@@ -38,7 +38,9 @@ jobs:
   metrics:
     name: Grade matured predictions
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    # Takes 7 to 10 minutes. At a limit of 10 it was cut off on 7 of 25 days in
+    # December 2026, and that day's grades were not published.
+    timeout-minutes: 25
 
     env:
       BELLWETHER_DATABASE_URL: ${{ secrets.BELLWETHER_DATABASE_URL }}
