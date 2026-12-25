@@ -65,14 +65,16 @@ class Fault(NamedTuple):
 
 # How long a job may be silent before that is a fault rather than a gap.
 #
-# Generous against the schedule: GitHub's cron is best-effort and a single
-# skipped slot is normal (SRS R-5). These are set at roughly four missed runs,
-# so an alert means a pattern rather than a hiccup.
+# Set against how often GitHub really runs these, not against the cron lines
+# (SRS R-5). The first limits, 60 and 150 minutes, assumed the cron; in December
+# 2026 GitHub ran each of these about three times a day, so half of all watchdog
+# runs were red with nothing wrong and no data lost. The longest gaps expected
+# that month are 11 hours for ingest with its extra trigger and 26 for label.
 SILENCE_MINUTES = {
-    "ingest": 60,
-    "score": 60,
-    "label": 150,
-    "label_secondary": 150,
+    "ingest": 12 * 60,
+    "score": 12 * 60,
+    "label": 36 * 60,
+    "label_secondary": 12 * 60,
     # Daily since 2026-09-10 (it was six-hourly), so the same margin as triggers.
     "metrics": 36 * 60,
     "triggers": 36 * 60,

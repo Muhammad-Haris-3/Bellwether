@@ -210,3 +210,10 @@ def test_training_and_evaluation_stay_manual_while_deciding_does_not() -> None:
         assert "schedule" not in _triggers(_load(name)), name
     for name in ("triggers.yml", "decide.yml"):
         assert "schedule" in _triggers(_load(name)), name
+
+
+def test_ingest_follows_every_other_scheduled_job() -> None:
+    """A renamed workflow would drop out of the trigger without any error."""
+    followed = _triggers(_load("ingest.yml"))["workflow_run"]["workflows"]
+    names = {_load(name)["name"] for name in SCHEDULED}
+    assert set(followed) == names - {"Ingest", "Reconcile", "Reproduce"}

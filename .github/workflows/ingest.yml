@@ -14,6 +14,12 @@ name: Ingest
 on:
   schedule:
     - cron: "*/10 * * * *"
+  # GitHub actually starts the schedule above about three times a day (median gap
+  # 388 minutes, December 2026). Every other scheduled job is a second chance:
+  # replayed over the same weeks, this brings the median gap to 47 minutes.
+  workflow_run:
+    workflows: [Label, Watchdog, Maintain, Metrics, Triggers, Decide, Lift Wing, Agreement]
+    types: [completed]
   workflow_dispatch:
     inputs:
       since:

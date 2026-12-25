@@ -92,8 +92,8 @@ that shaped the design, including the parts that are worse for it.
 
 | Job | Cadence |
 |---|---|
-| Ingest + score | every 10 minutes |
-| Label harvest | every 30 minutes |
+| Ingest + score | about hourly: asked for every 10 minutes, and after every other job, because GitHub drops most scheduled runs |
+| Label harvest | about three times a day (asked for every 30 minutes) |
 | Metrics | every 6 hours |
 | Reconcile · Reproduce · Lift Wing · Triggers · Decide · Agreement | daily |
 | Watchdog | hourly |

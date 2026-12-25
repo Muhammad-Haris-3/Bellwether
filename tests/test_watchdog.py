@@ -64,12 +64,12 @@ def test_a_system_that_has_never_run_is_not_a_fault(fresh_db: None) -> None:
 def test_a_stopped_job_is_a_fault(fresh_db: None) -> None:
     with connect() as conn:
         _ran(conn, "ingest", minutes_ago=5)
-        _ran(conn, "label", minutes_ago=600)
+        _ran(conn, "label", minutes_ago=3000)
         faults = watchdog.check(conn)
 
     assert len(faults) == 1
     assert faults[0].key == "silence:label"
-    assert "600 minutes ago" in faults[0].message
+    assert "3000 minutes ago" in faults[0].message
 
 
 @pytest.mark.db
