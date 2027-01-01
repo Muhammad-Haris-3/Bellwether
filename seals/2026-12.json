@@ -1,0 +1,10 @@
+{
+  "algorithm": "sha256",
+  "digest": "f66caeb901627a33b6bf58595f60cc67bf20d834d9a34a42e8d944212c3d24ad",
+  "month": "2026-12",
+  "row_counts": {
+    "outcome.labels": 259858,
+    "register.predictions": 230844
+  },
+  "sealed_at_utc": "2027-01-01T10:59:08.546806+00:00"
+}
