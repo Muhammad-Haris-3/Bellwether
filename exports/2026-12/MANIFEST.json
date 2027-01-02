@@ -1,0 +1,59 @@
+{
+  "code_commit": "3f4c953c37dafb822a11b9748626692159ec5acb",
+  "exported_at_utc": "2027-01-02T10:17:00.064342+00:00",
+  "files": {
+    "outcome.labels.tsv.gz": {
+      "rows": 259858,
+      "sha256": "d5f3f7d3e1686aabd14590c39833d4f5667415ef655e9607cb8285407976ef45"
+    },
+    "register.predictions.tsv.gz": {
+      "rows": 230844,
+      "sha256": "3b3954f3fadcab6028b19512c82beac3d4e2c96d8b26a1a355269fb3d6b71826"
+    },
+    "results/decide.champion_history.csv.gz": {
+      "rows": 0,
+      "sha256": "5eb26723f4309dc180a24c2bacb8e6f6f65e2389a80342f12cee0f2b7ee941f9"
+    },
+    "results/decide.model_decisions.csv.gz": {
+      "rows": 0,
+      "sha256": "86e7e4642efa81821174bce4fb53a1339e5d38a4808e88911c14754f272351bd"
+    },
+    "results/decide.trigger_evaluations.csv.gz": {
+      "rows": 118,
+      "sha256": "0aad0e0e6cf490c9cf4b66f365f6d9b905178393ff215d273d4f8e8a75bdc092"
+    },
+    "results/outcome.calibration_bins.csv.gz": {
+      "rows": 8130,
+      "sha256": "659b792c5f5bb6334c0daaaf4fb1af1c9946539fb65cfe9300091556668ee564"
+    },
+    "results/outcome.evaluations.csv.gz": {
+      "rows": 5,
+      "sha256": "c78d3f701e16709f3f333a0d385e3080a81ddeb89dbed6cb0a35e00b083bbcb6"
+    },
+    "results/outcome.label_agreement.csv.gz": {
+      "rows": 714,
+      "sha256": "c187532311e1f0d1e978dcc2621b906d40d6314ae92c88ad5751c178850a0828"
+    },
+    "results/outcome.liftwing_scores.csv.gz": {
+      "rows": 19502,
+      "sha256": "a72205470e166162b0ac0c6225bc36400210b4efb738b80ef1ddcfd33ebeba95"
+    },
+    "results/outcome.prediction_metrics.csv.gz": {
+      "rows": 6478,
+      "sha256": "2eb3b249b7f2e236741720c063b5c0e1bf6a6f051b0e9aed2b4dcba4509dcd46"
+    },
+    "results/register.model_registry.csv.gz": {
+      "rows": 15,
+      "sha256": "e1d933f22ab226ac55b99d0d117772d57fb6a38cf9bc92e4c13881bc2445806f"
+    },
+    "results/register.reproductions.csv.gz": {
+      "rows": 48,
+      "sha256": "e46e5e233a8a586407df02e8509f38e1cbcb794aae5c6f2685bab959c47fe34a"
+    }
+  },
+  "month": "2026-12",
+  "seal": {
+    "digest": "f66caeb901627a33b6bf58595f60cc67bf20d834d9a34a42e8d944212c3d24ad",
+    "file": "seals/2026-12.json"
+  }
+}
